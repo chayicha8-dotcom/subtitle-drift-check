@@ -2,9 +2,18 @@
 
 Would one time shift fix your subtitles? Compare matching words near the start, middle and end before moving an entire track. This offline Python 3 command reads timestamps only. It never edits the subtitle file.
 
-    python drift.py delay.csv
-    python drift.py stretch.csv
-    python -m unittest
+    python -m pip install subtitle-drift-check
+    subtitle-drift-check delay.csv
+
+Save this example as delay.csv or download both [example files](https://github.com/chayicha8-dotcom/subtitle-drift-check).
+
+```csv
+reference_ms,subtitle_ms
+1120,1520
+49560,49960
+89620,90020
+
+```
 
 The reference times come from three exported cue starts in the [Reeltext subtitle timing example](https://getreeltranscript.com/instagram-transcript-subtitle-drift). Both subtitle columns are simulations. The delay example adds 400 ms to each start. The stretch example multiplies each start by 1.01. These are not observed transcription errors.
 

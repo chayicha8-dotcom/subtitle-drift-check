@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subtitle-drift-check"
+version = "0.1.0"
+description = "Measure subtitle timing offsets and residual drift from a CSV of reference and cue times."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+
+[project.scripts]
+subtitle-drift-check = "subtitle_drift_check:main"
+
+[project.urls]
+Source = "https://github.com/chayicha8-dotcom/subtitle-drift-check"
+Documentation = "https://getreeltranscript.com/instagram-transcript-subtitle-drift"
+
+[tool.setuptools]
+py-modules = ["subtitle_drift_check"]

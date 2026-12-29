@@ -1,5 +1,5 @@
 import unittest
-from drift import analyze
+from subtitle_drift_check import analyze
 
 
 class TestDrift(unittest.TestCase):
